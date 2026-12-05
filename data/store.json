@@ -875,7 +875,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1005,11 +1005,13 @@
         "arxiv": [
           "2609.28645"
         ],
-        "doi": []
+        "doi": [
+          "10.5244/c.40.148"
+        ]
       },
       "url": "https://arxiv.org/abs/2609.28645",
       "pdf": "https://arxiv.org/pdf/2609.28645",
-      "venue": "arXiv",
+      "venue": "BMVC 2026",
       "comment": "Accepted to BMVC 2026",
       "categories": [
         "cs.CV"
@@ -1020,7 +1022,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1745,7 +1747,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1812,7 +1814,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1874,7 +1876,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1950,7 +1952,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3302,7 +3304,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3376,7 +3378,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3452,7 +3454,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3545,7 +3547,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3613,7 +3615,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3682,7 +3684,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3756,7 +3758,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7009,7 +7011,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7085,7 +7087,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7150,7 +7152,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7220,7 +7222,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7283,7 +7285,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7345,7 +7347,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7412,7 +7414,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7477,7 +7479,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7551,7 +7553,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7626,7 +7628,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7699,7 +7701,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7756,7 +7758,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7823,7 +7825,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7884,7 +7886,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7946,7 +7948,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8010,7 +8012,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8074,7 +8076,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8134,7 +8136,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8195,7 +8197,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8256,7 +8258,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8320,7 +8322,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8385,7 +8387,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8452,7 +8454,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8516,7 +8518,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8580,7 +8582,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8640,7 +8642,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8710,7 +8712,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8772,7 +8774,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8832,7 +8834,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8893,7 +8895,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8965,7 +8967,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9032,7 +9034,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9090,7 +9092,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9159,7 +9161,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9219,7 +9221,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9282,7 +9284,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9350,7 +9352,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9406,7 +9408,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9467,7 +9469,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9540,7 +9542,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9610,7 +9612,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9681,7 +9683,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9758,7 +9760,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9830,7 +9832,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9892,7 +9894,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9957,7 +9959,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10021,7 +10023,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10087,7 +10089,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10147,7 +10149,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10208,7 +10210,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10273,7 +10275,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10343,7 +10345,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10406,7 +10408,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10471,7 +10473,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10530,7 +10532,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10592,7 +10594,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10657,7 +10659,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10721,7 +10723,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14076,7 +14078,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14140,7 +14142,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14195,7 +14197,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14253,7 +14255,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14325,7 +14327,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14384,7 +14386,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14457,7 +14459,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14524,7 +14526,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14587,7 +14589,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14649,7 +14651,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14707,7 +14709,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14770,7 +14772,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14839,7 +14841,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14918,7 +14920,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14984,7 +14986,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15041,7 +15043,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15109,7 +15111,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15184,7 +15186,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15246,7 +15248,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15305,7 +15307,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15369,7 +15371,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15438,7 +15440,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15498,7 +15500,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15573,7 +15575,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15629,7 +15631,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15698,7 +15700,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15766,7 +15768,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15830,7 +15832,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15896,7 +15898,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15963,7 +15965,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16153,7 +16155,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16222,7 +16224,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16285,7 +16287,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16347,7 +16349,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16410,7 +16412,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16470,7 +16472,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -17698,7 +17700,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -19231,7 +19233,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-23T05:16:26Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -19362,7 +19364,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-26T05:13:24Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -21234,7 +21236,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-07T06:31:07Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22164,14 +22166,12 @@
         "Zhongyu Xia",
         "Zhiwei Lin",
         "Yongtao Wang",
-        "Ming–Hsuan Yang"
+        "Ming-Hsuan Yang"
       ],
       "abstract": "Three-dimensional feature extraction and multi-task perception are fundamental components of modern autonomous driving systems. Although large image encoders, high-resolution inputs, and long temporal contexts can substantially improve representation quality and overall performance, jointly leveraging these strategies remains challenging due to prohibitive computational costs during both training and inference. Furthermore, different perception tasks often require distinct feature representations, making it difficult for a unified architecture to achieve end-to-end multi-task performance comparable to specialized single-task systems. To address these challenges, we propose HENet++, a unified framework for multi-task 3D perception and end-to-end autonomous driving that employs a hybrid image encoding strategy, using a large encoder for short-term frames and a lightweight encoder for long-term temporal context to strike a favorable balance between accuracy and efficiency. The framework jointly extracts dense background features and sparse foreground features, enabling task-specific representations that reduce cumulative errors and provide richer information for downstream prediction and planning modules. HENet++ is compatible with diverse 3D feature extraction pipelines and supports multi-modal inputs, including camera and radar data. Extensive experiments demonstrate state-of-the-art performance on the nuScenes multi-task 3D perception benchmark, achieving the lowest collision rate on the nuScenes planning benchmark and higher PDMS on the NAVSIM benchmark.",
-      "abstract_source": "openalex",
-      "published": "2026-11-12T00:00:00Z",
-      "published_precision": "day",
-      "updated": "2026-11-16T12:05:36.265796",
-      "version": 2,
+      "published": "2025-11-10T13:49:59Z",
+      "updated": "2026-12-03T04:39:43Z",
+      "version": 3,
       "identifiers": {
         "arxiv": [
           "2511.07106"
@@ -22180,23 +22180,22 @@
           "10.1007/s11263-026-03078-6"
         ]
       },
-      "url": "https://doi.org/10.1007/s11263-026-03078-6",
+      "url": "https://arxiv.org/abs/2511.07106",
       "pdf": "https://arxiv.org/pdf/2511.07106",
-      "oa_pdf": "https://arxiv.org/pdf/2511.07106",
       "venue": "International Journal of Computer Vision",
       "comment": "Accepted for publication in IJCV. Project Page: https://github.com/VDIGPKU/HENet",
       "categories": [
         "article",
         "cs.CV"
       ],
-      "origin": "openalex",
       "imported": false,
+      "origin": "openalex",
       "sources": [
         "openalex",
         "arxiv"
       ],
       "first_seen": "2026-11-14T06:57:16Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22206,8 +22205,16 @@
           "version": 0,
           "updated": "2026-11-13T13:42:25.865203",
           "published": "2026-11-12T00:00:00Z"
+        },
+        {
+          "title": "HENet++: Hybrid Encoding and Multi-task Learning for 3D Perception and Planning in Autonomous Driving",
+          "version": 2,
+          "updated": "2026-11-16T12:05:36.265796",
+          "published": "2026-11-12T00:00:00Z"
         }
       ],
+      "abstract_source": "openalex",
+      "oa_pdf": "https://arxiv.org/pdf/2511.07106",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -22337,7 +22344,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22396,7 +22403,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22459,7 +22466,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22525,7 +22532,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22589,7 +22596,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -23381,7 +23388,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-17T08:25:05Z",
-      "last_seen": "2026-11-30T08:55:48Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24593,7 +24600,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24816,7 +24823,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25032,7 +25039,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25111,7 +25118,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25185,7 +25192,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25418,7 +25425,7 @@
         "openalex"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25497,7 +25504,7 @@
         "openalex"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25562,7 +25569,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25653,7 +25660,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25714,8 +25721,8 @@
       "authors": [
         "Hongjin Chen",
         "Liangwei Qin",
-        "Shaojie Ren",
         "Weicheng Feng",
+        "Shaojie Ren",
         "Jingwen Sun",
         "Zezhi Liu",
         "Liang Xu",
@@ -25724,10 +25731,10 @@
         "Yong Li",
         "Zhibo Chen"
       ],
-      "abstract": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen video renderer from 0.277 to 0.503 in weighted overall score, achieving state-of-the-art training-free performance and surpassing the fine-tuned reference. The same scene code and proxies also transfer zero-shot to two additional frozen video renderers with comparable results. Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor scenes, pairing executable spatial memory with Gaussian splatting outperforms episodic memory in long-horizon planning and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
+      "abstract": "Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given causal egocentric observations and a language instruction, its front end synthesizes, visually refines, and verifies a metric scene program against observed views before planning a collision-free path toward the instructed target. This front end drives two interchangeable back ends: frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277 to 0.503 in weighted overall (WO) score, leading all zero-shot baselines and surpassing the fine-tuned reference (0.478 WO). The same scene code and proxies transfer zero-shot to SolarRenderer (0.496 WO) and EdenLive (0.494 WO). Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor 3DGS scans, executable spatial memory outperforms episodic memory in long-horizon arrival and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
       "published": "2026-11-30T17:44:56Z",
-      "updated": "2026-12-01T18:37:53Z",
-      "version": 2,
+      "updated": "2026-12-03T14:52:08Z",
+      "version": 3,
       "identifiers": {
         "arxiv": [
           "2611.41729"
@@ -25749,7 +25756,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25758,6 +25765,12 @@
           "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
           "version": 1,
           "updated": "2026-11-30T17:44:56Z",
+          "published": "2026-11-30T17:44:56Z"
+        },
+        {
+          "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+          "version": 2,
+          "updated": "2026-12-01T18:37:53Z",
           "published": "2026-11-30T17:44:56Z"
         }
       ],
@@ -25778,15 +25791,15 @@
         "evidence": [
           {
             "label": "gaussian",
-            "quote": "nds: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen vid"
+            "quote": "frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277"
           },
           {
             "label": "geometry",
-            "quote": "lts. Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and out"
+            "quote": "WO). Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and out"
           },
           {
             "label": "GS",
-            "quote": "nds: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen vid"
+            "quote": "frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277"
           }
         ]
       }
@@ -25827,7 +25840,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25906,7 +25919,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25982,7 +25995,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26070,7 +26083,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26137,7 +26150,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26204,7 +26217,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26284,7 +26297,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26356,7 +26369,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-04T01:25:22Z",
+      "last_seen": "2026-12-05T08:20:36Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26385,28 +26398,535 @@
           }
         ]
       }
+    },
+    "arxiv:2612.06017": {
+      "id": "arxiv:2612.06017",
+      "title": "Point Clustering Encoders",
+      "authors": [
+        "Evangelos Chatzipantazis",
+        "Guillem Brasó",
+        "Cristiano Saltori",
+        "Sérgio Agostinho",
+        "Kostas Daniilidis",
+        "Aljoša Ošep",
+        "Laura Leal-Taixé"
+      ],
+      "abstract": "Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge. Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections. While successful in 2D, these designs need rethinking for the 3D domain, where point coordinates, which define the underlying geometric manifold on which feature representations are learned, are sensitive to sensor-specific sampling patterns. In such architectures, skip connections allow low-level coordinate cues to bypass the semantic bottleneck, leading the model to overfit to local spatial patterns rather than learning robust, transferable semantic abstractions. We rethink this design and introduce Point Clustering Encoders (PCE), a minimal, decoder-free network that treats point cloud processing as a hierarchy of end-to-end learned spatial supertokens. At the core of PCE is our Reversible Attention Pooling (RAP) layer, which models hierarchical downsampling as a (time-)reversible Markov chain. By coupling upsampling to the reverse chain, we eliminate the need for traditional decoders; the task of representation learning is fully delegated to the encoder. PCE achieves competitive or improved segmentation accuracy with fewer parameters in fully supervised and self-supervised outdoor LiDAR settings and indoor open-vocabulary segmentation with mask-text supervision. Refining RAP groupings and an affine head with fixed encoder blocks naturally enables parameter-efficient fine-tuning: 4.7M trainable parameters (12% of full PCE) achieve mIoU comparable to fully fine-tuning Sonata (124.8M). PCE also supports adaptive inference-time pruning and generalizes to scenes of up to 6.5M points.",
+      "published": "2026-12-03T16:27:57Z",
+      "updated": "2026-12-03T16:27:57Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.06017"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.06017",
+      "pdf": "https://arxiv.org/pdf/2612.06017",
+      "venue": "arXiv",
+      "comment": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "UPC"
+        ],
+        "task": "segmentation",
+        "methods": [
+          "self-supervised",
+          "clustering",
+          "geometry"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "self-supervised",
+            "quote": "mentation accuracy with fewer parameters in fully supervised and self-supervised outdoor LiDAR settings and indoor open-vocabulary segmentation with mask-text supervision. Refining"
+          },
+          {
+            "label": "clustering",
+            "quote": "Point Clustering Encoders Learning expressive and transferable representations from unstructured 3D data remains"
+          },
+          {
+            "label": "geometry",
+            "quote": "3D domain, where point coordinates, which define the underlying geometric manifold on which feature representations are learned, are sensitive to sensor-specific sampling"
+          },
+          {
+            "label": "UPC",
+            "quote": "mentation accuracy with fewer parameters in fully supervised and self-supervised outdoor LiDAR settings and indoor open-vocabulary segmentation with mask-text supervision. Refining"
+          }
+        ]
+      }
+    },
+    "arxiv:2612.05486": {
+      "id": "arxiv:2612.05486",
+      "title": "RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders",
+      "authors": [
+        "Shihab Aaqil Ahamed",
+        "Akthas Absar",
+        "Shanaka Liyanaarachchi",
+        "Chathurya Wijethunga",
+        "Mohamed Afham",
+        "Muhammad Haris Khan",
+        "Ranga Rodrigo"
+      ],
+      "abstract": "Existing point cloud-based Masked Autoencoders (MAEs) often focus either on RGB images or depth data in isolation, failing to fully leverage the rich, complementary information present in corresponding rendered RGB-D (RGB and depth) images. These RGB-D images capture both colour and geometric features that are crucial for distinguishing semantically similar objects. To address this limitation, we propose RNDP-MAE, a self-supervised MAE pre-training framework that integrates multi-scale point clouds with RGB-D images to maximize mutual multi-scale 3D-2D feature correspondence. Our approach adopts two strategies: first, 2D semantic-guided masking with 2D-semantic reconstruction to distil learned 2D semantic knowledge from depth data into 3D point clouds. Second, multi-scale contrastive learning to enforce 3D-2D correspondence by maximizing agreement between visible token embeddings learned from point clouds and RGB images in a shared multi-scale feature space. This joint learning objective extracts geometric and colour features by combining the 3D-2D feature correspondence across modalities crucial for acquiring rich label-free learning supervisory signals from point clouds and images in a self-supervised fashion. Extensive experiments demonstrate that the proposed method surpasses the state-of-the-art approaches. Furthermore, ablation studies highlight the significance of using RGB-D images in conjunction and validate the potency of RNDP-MAE in capturing 3D-2D feature correspondences for transferable 3D representation learning.",
+      "published": "2026-12-03T11:12:18Z",
+      "updated": "2026-12-03T11:12:18Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.05486"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.05486",
+      "pdf": "https://arxiv.org/pdf/2612.05486",
+      "venue": "arXiv",
+      "comment": "17 pages, 6 figures, 12 tables",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "UPC",
+          "CL"
+        ],
+        "task": "other",
+        "methods": [
+          "self-supervised",
+          "contrastive",
+          "cross-modal",
+          "active-learning",
+          "geometry"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "self-supervised",
+            "quote": "ilar objects. To address this limitation, we propose RNDP-MAE, a self-supervised MAE pre-training framework that integrates multi-scale point clouds with RGB-D images to maximize m"
+          },
+          {
+            "label": "contrastive",
+            "quote": "RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders Existing poi"
+          },
+          {
+            "label": "cross-modal",
+            "quote": "d colour features by combining the 3D-2D feature correspondence across modalities crucial for acquiring rich label-free learning supervisory signals from point clouds and image"
+          },
+          {
+            "label": "active-learning",
+            "quote": "ture correspondence across modalities crucial for acquiring rich label-free learning supervisory signals from point clouds and images in a self-supervised fashion. Extensive e"
+          },
+          {
+            "label": "geometry",
+            "quote": "GB and depth) images. These RGB-D images capture both colour and geometric features that are crucial for distinguishing semantically similar objects. To address this limita"
+          },
+          {
+            "label": "UPC",
+            "quote": "ilar objects. To address this limitation, we propose RNDP-MAE, a self-supervised MAE pre-training framework that integrates multi-scale point clouds with RGB-D images to maximize m"
+          },
+          {
+            "label": "CL",
+            "quote": "RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders Existing poi"
+          }
+        ]
+      }
+    },
+    "arxiv:2612.05416": {
+      "id": "arxiv:2612.05416",
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "authors": [
+        "Yuxiang Yang",
+        "Jiaru Zhong",
+        "Huaiyuan Xu",
+        "Junliang Chen",
+        "Yi Wang",
+        "Lap-Pui Chau"
+      ],
+      "abstract": "Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy forecaster, or ratiocinate 3D scenarios using a Vision-Language Model (VLM), with these two functionalities confined to separate systems. To bridge this divide, we propose UniCORN, a vision-centric framework that unifies 4D perception and reasoning within a consolidated VLM. By aligning 4D geometric representation and textual semantics into a shared latent space using a semantic-guided interaction module, UniCORN unifies the understanding and causal reasoning of 4D scene dynamics with a consolidated model. To support the training and standardized evaluation of future-oriented 4D reasoning, we introduce DriveReason-4D, the first largescale and temporally grounded 4D Visual Question Answering (VQA) benchmark for dynamic driving scenes. Given only historical multi-view observations, models are required to reason about future scene evolution. DriveReason-4D contains over 102K future-oriented QA pairs with human-verified Chain-of-Thought (CoT) rationales. Extensive experiments on nuScenes, OpenOccupancy, and DriveReason-4D demonstrate that UniCORN achieves competitive or better performance in both 4D occupancy forecasting and future-oriented scene reasoning.",
+      "published": "2026-12-03T10:20:47Z",
+      "updated": "2026-12-03T10:20:47Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.05416"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.05416",
+      "pdf": "https://arxiv.org/pdf/2612.05416",
+      "venue": "arXiv",
+      "comment": "25 pages, 12 figures.Project Page: https://metarobo.github.io/UniCORN/",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "AD"
+        ],
+        "task": "adjacent",
+        "methods": [
+          "alignment",
+          "cross-modal",
+          "vision-language",
+          "geometry",
+          "occupancy",
+          "temporal"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "alignment",
+            "quote": "nifies 4D perception and reasoning within a consolidated VLM. By aligning 4D geometric representation and textual semantics into a shared latent space using a semantic-gu"
+          },
+          {
+            "label": "cross-modal",
+            "quote": "VQA) benchmark for dynamic driving scenes. Given only historical multi-view observations, models are required to reason about future scene evolution. DriveReason-4D contains o"
+          },
+          {
+            "label": "vision-language",
+            "quote": "y a 4D occupancy forecaster, or ratiocinate 3D scenarios using a Vision-Language Model (VLM), with these two functionalities confined to separate systems. To bridge this divide, we"
+          },
+          {
+            "label": "geometry",
+            "quote": "rception and reasoning within a consolidated VLM. By aligning 4D geometric representation and textual semantics into a shared latent space using a semantic-guided interacti"
+          },
+          {
+            "label": "occupancy",
+            "quote": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving Understanding and reasoning about 3D environmental"
+          },
+          {
+            "label": "temporal",
+            "quote": "autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy forecaster, or ratiocinate 3D scenarios using a Vision-Language Model (V"
+          },
+          {
+            "label": "AD",
+            "quote": "nified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both crit"
+          }
+        ]
+      }
+    },
+    "arxiv:2612.05243": {
+      "id": "arxiv:2612.05243",
+      "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting",
+      "authors": [
+        "Ye Wu",
+        "Ruiqi Song",
+        "Nanxin Zeng",
+        "Junjie Cheng",
+        "Ximiao Li",
+        "Yunfeng Ai"
+      ],
+      "abstract": "Vision-based 4D occupancy forecasting provides future scene states for autonomous-driving planning. Existing methods typically predict discrete future frames through latent transition or motion propagation, making them sensitive to accumulated errors and fixed output timestamps. We propose StreamOcc, a direct 4D field modeling framework that represents the forecasting interval using structured 4D Gaussian primitives. Historical multi-view image features and the current ego state are used to iteratively refine Gaussian queries and anchors, forming a unified spatio-temporal field. Semantic occupancy at multiple target timestamps can then be sampled independently and in parallel without autoregressive rollout. The refined ego-state representation also supports future trajectory prediction. Experiments on Occ3D-nuScenes show that StreamOcc achieves the best average semantic mIoU among the compared methods, strong motion planning performance, and an inference speed of 8.0 FPS.",
+      "published": "2026-12-03T08:32:24Z",
+      "updated": "2026-12-03T08:32:24Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.05243"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.05243",
+      "pdf": "https://arxiv.org/pdf/2612.05243",
+      "venue": "arXiv",
+      "comment": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "GS"
+        ],
+        "task": "adjacent",
+        "methods": [
+          "cross-modal",
+          "gaussian",
+          "occupancy",
+          "temporal"
+        ],
+        "basis": "title+abstract",
+        "certainty": "clear-keywords",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "cross-modal",
+            "quote": "ing interval using structured 4D Gaussian primitives. Historical multi-view image features and the current ego state are used to iteratively refine Gaussian queries and anchor"
+          },
+          {
+            "label": "gaussian",
+            "quote": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting Vision-based 4D occupancy forecasting provides future scene states"
+          },
+          {
+            "label": "occupancy",
+            "quote": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting Vision-based 4D occupancy forecasting provides future scene states for autonomous-drivi"
+          },
+          {
+            "label": "temporal",
+            "quote": "ly refine Gaussian queries and anchors, forming a unified spatio-temporal field. Semantic occupancy at multiple target timestamps can then be sampled independently and in pa"
+          },
+          {
+            "label": "GS",
+            "quote": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting Vision-based 4D occupancy forecasting provides future scene states"
+          }
+        ]
+      }
+    },
+    "arxiv:2612.05038": {
+      "id": "arxiv:2612.05038",
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "abstract": "Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticKITTI SSC keyframes, we audit 36,134 diagnostic QA pairs and build OccReason-KITTI-Clean (21,049 train / 4,716 Val 08) with single-scan visible anchors, chance-level text/letter probes, and 1:1 matched-occluded-zone occupancy tests (ENV), where 10-feature geometric rules reach 54.68% AUROC. We propose Dual-Head QG-3DGC, uniting 3D frustum completion, paraxial Beer-Lambert attenuation, Metric 3D RoI context-halo pooling, stop-gradient heads, and a 36-token Qwen2.5-VL-7B LoRA bridge. On Val 08, RGB-Only LoRA leads All-6, whereas pure-3D QG-3DGC reaches 72.05% ENV AUROC (75.00% 1:1 bipartite matching, 4.6* lower ECE), cuts horizon MAE to 2.66 m (+17.06%), and cuts AURC to 30.50%, while 36-token LoRA attains 57.55% All-6, 68.83% ENV AUROC, and 27.23% AURC.",
+      "published": "2026-12-03T05:42:41Z",
+      "updated": "2026-12-03T05:42:41Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.05038"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.05038",
+      "pdf": "https://arxiv.org/pdf/2612.05038",
+      "venue": "arXiv",
+      "comment": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "AD"
+        ],
+        "task": "adjacent",
+        "methods": [
+          "vision-language",
+          "prompt-adapter",
+          "uncertainty",
+          "geometry",
+          "occupancy"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "vision-language",
+            "quote": "ty Blind-Spot Reasoning in Autonomous Driving Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface"
+          },
+          {
+            "label": "prompt-adapter",
+            "quote": "-halo pooling, stop-gradient heads, and a 36-token Qwen2.5-VL-7B LoRA bridge. On Val 08, RGB-Only LoRA leads All-6, whereas pure-3D QG-3DGC reaches 72.05% ENV AUROC (75."
+          },
+          {
+            "label": "uncertainty",
+            "quote": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving Autonomous-driving vision-language models (VLMs) incre"
+          },
+          {
+            "label": "geometry",
+            "quote": "arks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticK"
+          },
+          {
+            "label": "occupancy",
+            "quote": "with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticKITTI SSC keyframes, we audit 36,134 d"
+          },
+          {
+            "label": "AD",
+            "quote": "Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existi"
+          }
+        ]
+      }
+    },
+    "doi:10.1109/tpami.2026.3758891": {
+      "id": "doi:10.1109/tpami.2026.3758891",
+      "title": "UniLION: Towards Unified Autonomous Driving Model with Linear Group RNNs",
+      "authors": [
+        "Zhe Liu",
+        "Jinghua Hou",
+        "Xiaoqing Ye",
+        "Jingdong Wang",
+        "Hengshuang Zhao",
+        "Xiang Bai"
+      ],
+      "abstract": "Although transformers have demonstrated remarkable capabilities across various domains, their quadratic attention mechanisms introduce significant computational overhead when processing long-sequence data. In this paper, we present a unified autonomous driving model, UniLION, which efficiently handles large-scale LiDAR point clouds, high-resolution multi-view images, and even temporal sequences based on the linear group RNN operator (i.e., performs linear RNN for grouped features). Remarkably, UniLION serves as a single versatile architecture that can seamlessly support multiple specialized variants (i.e., LiDAR-only, temporal LiDAR, multi-modal, and multi-modal temporal fusion configurations) without requiring explicit temporal or multi-modal fusion modules. Moreover, UniLION consistently delivers competitive and even state-of-the-art performance across a wide range of core tasks, including 3D perception (e.g., 3D object detection, 3D object tracking, 3D occupancy prediction, BEV map segmentation), prediction (e.g., motion prediction), and planning (e.g., end-to-end planning). This unified paradigm naturally simplifies the design of multi-modal and multi-task autonomous driving systems while maintaining superior performance. Ultimately, we hope UniLION offers a fresh perspective on the development of 3D foundation models in autonomous driving. Code is available at https://github.com/happinesslz/UniLION",
+      "published": "2025-11-03T17:24:19Z",
+      "updated": "2025-11-03T17:24:19Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2511.01768"
+        ],
+        "doi": [
+          "10.1109/tpami.2026.3758891"
+        ]
+      },
+      "url": "https://arxiv.org/abs/2511.01768",
+      "pdf": "https://arxiv.org/pdf/2511.01768",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "comment": "",
+      "categories": [
+        "article",
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "openalex",
+      "sources": [
+        "openalex",
+        "arxiv"
+      ],
+      "first_seen": "2026-12-05T08:20:36Z",
+      "last_seen": "2026-12-05T08:20:36Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [
+        {
+          "title": "UniLION: Towards Unified Autonomous Driving Model With Linear Group RNNs",
+          "version": 0,
+          "updated": "2026-12-04T08:57:22.847569",
+          "published": "2026-12-02T00:00:00Z"
+        }
+      ],
+      "abstract_source": "openalex",
+      "oa_pdf": "https://arxiv.org/pdf/2511.01768",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "AD"
+        ],
+        "task": "adjacent",
+        "methods": [
+          "cross-modal",
+          "foundation-model",
+          "occupancy",
+          "temporal"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "cross-modal",
+            "quote": "multiple specialized variants (i.e., LiDAR-only, temporal LiDAR, multi-modal, and multi-modal temporal fusion configurations) without requiring explicit temporal or multi-modal"
+          },
+          {
+            "label": "foundation-model",
+            "quote": "hope UniLION offers a fresh perspective on the development of 3D foundation models in autonomous driving. Code is available at https://github.com/happinesslz/UniLION"
+          },
+          {
+            "label": "occupancy",
+            "quote": "3D perception (e.g., 3D object detection, 3D object tracking, 3D occupancy prediction, BEV map segmentation), prediction (e.g., motion prediction), and planning (e.g., end-to"
+          },
+          {
+            "label": "temporal",
+            "quote": "LiDAR point clouds, high-resolution multi-view images, and even temporal sequences based on the linear group RNN operator (i.e., performs linear RNN for grouped features)."
+          },
+          {
+            "label": "AD",
+            "quote": "UniLION: Towards Unified Autonomous Driving Model with Linear Group RNNs Although transformers have demonstrated remarkable capabilities across"
+          }
+        ]
+      }
     }
   },
   "queries": {
     "unsupervised-pointcloud-seg": {
       "query_hash": "92213064035cd303bdb9e8d8fde63f27666cbf56c8152ed8222cdf64fcd52c3c",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "contrastive-learning": {
       "query_hash": "df500156a463c480a2eb038a93e2493360cee533b2bac464b5b1ca9d2ecd1f61",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "autonomous-driving": {
       "query_hash": "7bf636a218a76f81768419d51e4b4bcd57e46f461033c76fa44fc8733a876962",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "3d-gaussian": {
       "query_hash": "2e99cb734e63685e5bbe44e68201bcdc123d8df343aa3573238b0e75430217cc",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     }
   },
   "events": [
@@ -29210,9 +29730,82 @@
       "title": "GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM",
       "at": "2026-12-04T01:25:22Z",
       "previous_version": 1
+    },
+    {
+      "key": "046396d67f1a2579987df44b",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.06017",
+      "title": "Point Clustering Encoders",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "3e90891c3ad851ecae573c30",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.05486",
+      "title": "RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "499706c6a4e3d8c87a048773",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.05416",
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "6893a6581007a5a6c9603d9c",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.05243",
+      "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "94467764e6b570b17e6ec5cb",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.05038",
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "1a0878f0a96ae75c10b41ad6",
+      "kind": "revised",
+      "paper_id": "arxiv:2611.41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "at": "2026-12-05T08:20:36Z",
+      "previous_version": 2
+    },
+    {
+      "key": "683b388f693676751d6e88de",
+      "kind": "discovered",
+      "paper_id": "doi:10.1109/tpami.2026.3758891",
+      "title": "UniLION: Towards Unified Autonomous Driving Model With Linear Group RNNs",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "352436cf644fe94d5cca23a3",
+      "kind": "metadata-updated",
+      "paper_id": "arxiv:2609.28645",
+      "title": "PePESeg3D: Perception Prior Enhances Multi-Scale Segmentation for 3D Gaussian Splatting",
+      "at": "2026-12-05T08:20:36Z"
+    },
+    {
+      "key": "1a80775dca878ad1edda0452",
+      "kind": "revised",
+      "paper_id": "doi:10.1109/tpami.2026.3758891",
+      "title": "UniLION: Towards Unified Autonomous Driving Model with Linear Group RNNs",
+      "at": "2026-12-05T08:20:36Z",
+      "previous_version": 0
+    },
+    {
+      "key": "d9c5a257efe1c8ee215ad18d",
+      "kind": "revised",
+      "paper_id": "doi:10.1007/s11263-026-03078-6",
+      "title": "HENet++: Hybrid Encoding and Multi-task Learning for 3D Perception and Planning in Autonomous Driving",
+      "at": "2026-12-05T08:20:36Z",
+      "previous_version": 2
     }
   ],
-  "revision_cursor": 138,
+  "revision_cursor": 19,
   "runs": [
     {
       "at": "2026-10-19T08:08:31Z",
@@ -29268,23 +29861,23 @@
       "note": "新增指本站首次发现;修订另计;关键词初筛不等于全文审核。"
     }
   ],
-  "last_full_success": "2026-12-04T01:25:22Z",
+  "last_full_success": "2026-12-05T08:20:36Z",
   "last_run": {
-    "at": "2026-12-04T01:25:22Z",
+    "at": "2026-12-05T08:20:36Z",
     "status": "ok",
     "counts": {
-      "new": 3,
-      "revised": 1,
+      "new": 6,
+      "revised": 3,
       "existing": 0,
-      "metadata": 0,
-      "unchanged": 156,
+      "metadata": 1,
+      "unchanged": 151,
       "conflict": 0
     },
     "sources": [
       {
         "source": "unsupervised-pointcloud-seg",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 2,
@@ -29293,8 +29886,8 @@
       },
       {
         "source": "contrastive-learning",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 2,
@@ -29303,22 +29896,22 @@
       },
       {
         "source": "autonomous-driving",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 4,
-        "stored": 4,
+        "matched": 6,
+        "stored": 6,
         "skipped": 0
       },
       {
         "source": "3d-gaussian",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 10,
-        "stored": 10,
+        "matched": 8,
+        "stored": 8,
         "skipped": 0
       },
       {
@@ -29387,52 +29980,52 @@
       {
         "source": "openalex:tpami",
         "journal": "IEEE TPAMI",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 26,
-        "stored": 0,
-        "skipped": 26
+        "matched": 23,
+        "stored": 1,
+        "skipped": 22
       },
       {
         "source": "openalex:ijcv",
         "journal": "IJCV",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 8,
+        "matched": 6,
         "stored": 0,
-        "skipped": 8
+        "skipped": 6
       },
       {
         "source": "openalex:tvcg",
         "journal": "IEEE TVCG",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 8,
+        "matched": 7,
         "stored": 2,
-        "skipped": 6
+        "skipped": 5
       },
       {
         "source": "openalex:tip",
         "journal": "IEEE TIP",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 2,
+        "matched": 9,
         "stored": 0,
-        "skipped": 2
+        "skipped": 9
       },
       {
         "source": "openalex:ral",
         "journal": "IEEE RA-L",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0,
@@ -29442,20 +30035,20 @@
       {
         "source": "openalex:isprs",
         "journal": "ISPRS J. P&RS",
-        "start": "2026-11-25T21:58:34Z",
-        "end": "2026-12-04T01:25:22Z",
+        "start": "2026-11-27T01:25:22Z",
+        "end": "2026-12-05T08:20:36Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 21,
+        "matched": 17,
         "stored": 0,
-        "skipped": 21
+        "skipped": 17
       },
       {
         "source": "known-revisions",
         "status": "ok",
         "matched": 40,
         "checked": 40,
-        "total_known": 153,
+        "total_known": 159,
         "stored": 40,
         "skipped": 0
       }
@@ -29473,7 +30066,7 @@
           "stored": 49
         },
         "2026": {
-          "last_success": "2026-12-04T01:25:22Z",
+          "last_success": "2026-12-05T08:20:36Z",
           "matched": 4055,
           "stored": 58
         }
@@ -29500,7 +30093,7 @@
           "stored": 0
         },
         "2026": {
-          "last_success": "2026-12-04T01:25:22Z",
+          "last_success": "2026-12-05T08:20:36Z",
           "matched": 2835,
           "stored": 36
         }
@@ -29516,7 +30109,7 @@
           "stored": 2
         },
         "2026": {
-          "last_success": "2026-12-04T01:25:22Z",
+          "last_success": "2026-12-05T08:20:36Z",
           "matched": 177,
           "stored": 6
         }
@@ -29537,33 +30130,33 @@
   "openalex": {
     "tpami": {
       "filter_hash": "8a4a53903c22830bb7bd2b7d9dfbf83c81cf7569f337dbc86aa152118b8619a0",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "ijcv": {
       "filter_hash": "e1699a41b1bbbb53aaa1b8d9d404eac090662ee6ec4551be146f7c53ca2b934a",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "tvcg": {
       "filter_hash": "bd31345905aa54af4af85ea7eadcec57ed688e69e73180c2a91d3af02eb8692d",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "tip": {
       "filter_hash": "4bde1e550c96d75c26508389a8fd42acdec98fa303d812a472adbf636cb57df7",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "ral": {
       "filter_hash": "27f8c15a362c4e70bf9ef0dbf189a68602c9782712775be815bfd6512aeb7a20",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     },
     "isprs": {
       "filter_hash": "62b6dc9b980c7b38d9505df72813e53d6122a339e46040c133f257723f416948",
-      "completed_until": "2026-12-04T01:25:22Z",
-      "last_success": "2026-12-04T01:25:22Z"
+      "completed_until": "2026-12-05T08:20:36Z",
+      "last_success": "2026-12-05T08:20:36Z"
     }
   }
 }
