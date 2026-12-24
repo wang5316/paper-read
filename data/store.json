@@ -875,7 +875,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1022,7 +1022,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1623,13 +1623,14 @@
         "Minghao Liu",
         "Zhiqiang Wei",
         "Hui-liang Shen",
+        "Hui Xiong",
         "Xichan Zhu",
         "Zhixiong Ma"
       ],
       "abstract": "4D radar provides geometric and motion cues that complement visual semantics, but integrating it into vision-language-action (VLA) models requires both radar--language alignment for semantic reasoning and explicit use of radar measurements for trajectory refinement and selection. To support these capabilities, we construct Cap4DR with 86,016 radar-image-text samples for alignment pretraining and OmniHD-QA with 520,161 question-answer pairs for instruction tuning across scene description, key-object reasoning, occupancy understanding, and trajectory planning. Building on these datasets, we propose RCVLA, a radar-camera VLA framework consisting of a radar-grounded semantic reasoning stage (RCVLA-Sem) and a trajectory arbitration stage (RCVLA-Phys). RCVLA-Sem performs gated bidirectional interaction between camera and radar tokens for driving question answering and reference trajectory generation, while auxiliary heads provide object and occupancy queries. RCVLA-Phys refines reference-guided trajectory candidates through truncated diffusion conditioned on these queries and cluster-level radar measurements, then calibrates candidate scores using radar-derived time-to-collision risk. On OmniHD-QA, RCVLA-Sem improves CIDEr by 9.92 points and reduces key-object velocity error by $21.9\\%$ relative to OmniDrive. RCVLA-Phys further reduces average L2 error from $0.348$ to $0.259\\,\\mathrm{m}$ and average open-loop collision rate from $0.576\\%$ to $0.175\\%$ relative to RCVLA-Sem. Ablation studies further show that language-aligned radar tokens improve semantic reasoning, while cluster-level radar measurements and risk calibration improve trajectory arbitration. Code will be released.",
       "published": "2026-09-26T14:40:01Z",
-      "updated": "2026-09-26T14:40:01Z",
-      "version": 1,
+      "updated": "2026-12-21T11:57:49Z",
+      "version": 2,
       "identifiers": {
         "arxiv": [
           "2609.32681"
@@ -1649,11 +1650,18 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
-      "versions": [],
+      "versions": [
+        {
+          "title": "RCVLA: 4D Radar-Grounded Semantic Reasoning and Trajectory Arbitration for Autonomous Driving",
+          "version": 1,
+          "updated": "2026-09-26T14:40:01Z",
+          "published": "2026-09-26T14:40:01Z"
+        }
+      ],
       "abstract_source": "arxiv",
       "classification": {
         "bucket": "excluded",
@@ -1747,7 +1755,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1814,7 +1822,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1876,7 +1884,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -1959,7 +1967,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3311,7 +3319,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3392,7 +3400,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3468,7 +3476,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3561,7 +3569,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3629,7 +3637,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3698,7 +3706,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -3772,7 +3780,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T08:23:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7025,7 +7033,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7101,7 +7109,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7166,7 +7174,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7236,7 +7244,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7299,7 +7307,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7361,7 +7369,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7428,7 +7436,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7493,7 +7501,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7567,7 +7575,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7642,7 +7650,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7715,7 +7723,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7772,7 +7780,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7839,7 +7847,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7900,7 +7908,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -7962,7 +7970,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8026,7 +8034,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8090,7 +8098,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8150,7 +8158,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8211,7 +8219,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8272,7 +8280,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8336,7 +8344,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8401,7 +8409,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8468,7 +8476,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8532,7 +8540,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8596,7 +8604,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8656,7 +8664,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8726,7 +8734,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8788,7 +8796,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8848,7 +8856,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8909,7 +8917,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -8981,7 +8989,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9048,7 +9056,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9106,7 +9114,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9175,7 +9183,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9235,7 +9243,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9298,7 +9306,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9366,7 +9374,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9422,7 +9430,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9483,7 +9491,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9556,7 +9564,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9626,7 +9634,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9697,7 +9705,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9774,7 +9782,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9846,7 +9854,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9908,7 +9916,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -9973,7 +9981,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10037,7 +10045,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10103,7 +10111,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10163,7 +10171,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10224,7 +10232,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10289,7 +10297,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10359,7 +10367,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10422,7 +10430,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10487,7 +10495,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10546,7 +10554,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10608,7 +10616,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10673,7 +10681,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -10737,7 +10745,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14092,7 +14100,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14156,7 +14164,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14211,7 +14219,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14269,7 +14277,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14341,7 +14349,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14400,7 +14408,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14473,7 +14481,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14540,7 +14548,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14603,7 +14611,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14665,7 +14673,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14723,7 +14731,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14786,7 +14794,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14855,7 +14863,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -14934,7 +14942,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15000,7 +15008,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15057,7 +15065,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15125,7 +15133,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15200,7 +15208,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15262,7 +15270,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15321,7 +15329,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15385,7 +15393,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15454,7 +15462,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15514,7 +15522,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15589,7 +15597,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15645,7 +15653,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15714,7 +15722,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15782,7 +15790,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15846,7 +15854,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15912,7 +15920,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -15979,7 +15987,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16169,7 +16177,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16238,7 +16246,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16301,7 +16309,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16363,7 +16371,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16426,7 +16434,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -16486,7 +16494,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -17714,7 +17722,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-19T13:19:54Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -19247,7 +19255,7 @@
         "dblp"
       ],
       "first_seen": "2026-10-23T05:16:26Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -19378,7 +19386,7 @@
         "arxiv"
       ],
       "first_seen": "2026-10-26T05:13:24Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -21250,7 +21258,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-07T06:31:07Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22223,7 +22231,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-14T06:57:16Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22372,7 +22380,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22431,7 +22439,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22494,7 +22502,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22560,7 +22568,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -22624,7 +22632,7 @@
         "dblp"
       ],
       "first_seen": "2026-11-16T07:11:59Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -23425,7 +23433,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-17T08:25:05Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26916,7 +26924,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -28990,7 +28998,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-15T19:48:42Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29086,7 +29094,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-15T19:48:42Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29163,7 +29171,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-15T19:48:42Z",
-      "last_seen": "2026-12-19T05:40:24Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29247,7 +29255,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-17T06:30:01Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29316,7 +29324,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-17T06:30:01Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29373,7 +29381,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-17T06:30:01Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29446,7 +29454,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-18T05:50:30Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29515,7 +29523,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-18T05:50:30Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29586,7 +29594,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-18T05:50:30Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -29691,7 +29699,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-18T05:50:30Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30013,7 +30021,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-21T06:11:35Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30078,7 +30086,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-21T06:11:35Z",
-      "last_seen": "2026-12-22T06:59:02Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30140,7 +30148,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-22T06:59:02Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30222,7 +30230,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-22T06:59:02Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30296,7 +30304,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-22T06:59:02Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30384,7 +30392,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-23T06:28:10Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30468,7 +30476,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-23T06:28:10Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30541,7 +30549,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-23T06:28:10Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30630,7 +30638,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-23T06:28:10Z",
-      "last_seen": "2026-12-23T06:28:10Z",
+      "last_seen": "2026-12-24T06:38:45Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -30659,28 +30667,109 @@
           }
         ]
       }
+    },
+    "arxiv:2612.38330": {
+      "id": "arxiv:2612.38330",
+      "title": "SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting",
+      "authors": [
+        "Devjyoti Chakraborty",
+        "Rakandhiya D. Rachmanto",
+        "Zaki Sukma",
+        "In Kee Kim",
+        "Suchendra M. Bhandarkar",
+        "Lakshmish Ramaswamy",
+        "Deepak R. Mishra",
+        "Nancy K. O'Hare"
+      ],
+      "abstract": "Accurate digital surface models (DSMs) from satellite imagery support urban modeling, disaster assessment, and large-scale mapping. However, DSMs must be recovered from sparse multi-date images affected by shadows, vegetation, low texture, and illumination variation. Under these conditions, photometric supervision is ambiguous, making Gaussian initialization and adaptive refinement difficult. In this work, we present SPAR-GS, a semantic prior-guided Gaussian splatting framework for satellite DSM reconstruction. Rather than imposing uncertain semantic and monocular priors as geometric targets, SPAR-GS uses these priors to shape the Gaussian representation and leaves final geometry to multi-view evidence. SPAR-GS is built on EOGS and learns semantic attributes within the shared Gaussian representation. It initializes Gaussians from a confidence-weighted pseudo-surface fused from multi-view Depth Anything V2 predictions. During optimization, persistent semantic boundaries determine where and how finely densification adds capacity. Across seven DFC2019 and IARPA scenes, SPAR-GS reduces mean DSM MAE from 1.64m to 1.44m (11.8%) over EOGS and improves every scene. Our ablation study confirms the contribution of each component, with refinement gains concentrated near semantic transitions, while using the same monocular prior as persistent geometric supervision degrades accuracy.",
+      "published": "2026-12-23T04:58:53Z",
+      "updated": "2026-12-23T04:58:53Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.38330"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.38330",
+      "pdf": "https://arxiv.org/pdf/2612.38330",
+      "venue": "arXiv",
+      "comment": "Accepted to WACV 2027",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "sources": [
+        "arxiv"
+      ],
+      "first_seen": "2026-12-24T06:38:45Z",
+      "last_seen": "2026-12-24T06:38:45Z",
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "abstract_source": "arxiv",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "GS"
+        ],
+        "task": "other",
+        "methods": [
+          "cross-modal",
+          "gaussian",
+          "uncertainty",
+          "geometry"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
+        "evidence": [
+          {
+            "label": "cross-modal",
+            "quote": "o shape the Gaussian representation and leaves final geometry to multi-view evidence. SPAR-GS is built on EOGS and learns semantic attributes within the shared Gaussian repres"
+          },
+          {
+            "label": "gaussian",
+            "quote": "S: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting Accurate digital surface models (DSMs) from satellite imagery support urban modeling, disaster asse"
+          },
+          {
+            "label": "uncertainty",
+            "quote": "framework for satellite DSM reconstruction. Rather than imposing uncertain semantic and monocular priors as geometric targets, SPAR-GS uses these priors to shape the Gaussian"
+          },
+          {
+            "label": "geometry",
+            "quote": "Rather than imposing uncertain semantic and monocular priors as geometric targets, SPAR-GS uses these priors to shape the Gaussian representation and leaves final geometry"
+          },
+          {
+            "label": "GS",
+            "quote": "S: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting Accurate digital surface models (DSMs) from satellite imagery support urban modeling, disaster asse"
+          }
+        ]
+      }
     }
   },
   "queries": {
     "unsupervised-pointcloud-seg": {
       "query_hash": "92213064035cd303bdb9e8d8fde63f27666cbf56c8152ed8222cdf64fcd52c3c",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "contrastive-learning": {
       "query_hash": "df500156a463c480a2eb038a93e2493360cee533b2bac464b5b1ca9d2ecd1f61",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "autonomous-driving": {
       "query_hash": "7bf636a218a76f81768419d51e4b4bcd57e46f461033c76fa44fc8733a876962",
-      "completed_until": "2026-12-22T06:59:02Z",
-      "last_success": "2026-12-22T06:59:02Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "3d-gaussian": {
       "query_hash": "2e99cb734e63685e5bbe44e68201bcdc123d8df343aa3573238b0e75430217cc",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     }
   },
   "events": [
@@ -34017,9 +34106,24 @@
       "paper_id": "arxiv:2612.34372",
       "title": "3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes",
       "at": "2026-12-23T06:28:10Z"
+    },
+    {
+      "key": "e2967ad86dd306a178eb51a5",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.38330",
+      "title": "SPAR-GS: Semantic Prior-Guided Representation Allocation for Satellite Gaussian Splatting",
+      "at": "2026-12-24T06:38:45Z"
+    },
+    {
+      "key": "9929069937ef15eadaabb5f5",
+      "kind": "revised",
+      "paper_id": "arxiv:2609.32681",
+      "title": "RCVLA: 4D Radar-Grounded Semantic Reasoning and Trajectory Arbitration for Autonomous Driving",
+      "at": "2026-12-24T06:38:45Z",
+      "previous_version": 1
     }
   ],
-  "revision_cursor": 185,
+  "revision_cursor": 20,
   "runs": [
     {
       "at": "2026-10-19T08:08:31Z",
@@ -34075,23 +34179,23 @@
       "note": "新增指本站首次发现;修订另计;关键词初筛不等于全文审核。"
     }
   ],
-  "last_full_success": "2026-12-22T06:59:02Z",
+  "last_full_success": "2026-12-24T06:38:45Z",
   "last_run": {
-    "at": "2026-12-23T06:28:10Z",
-    "status": "partial",
+    "at": "2026-12-24T06:38:45Z",
+    "status": "ok",
     "counts": {
-      "new": 4,
-      "revised": 0,
+      "new": 1,
+      "revised": 1,
       "existing": 0,
       "metadata": 0,
-      "unchanged": 150,
+      "unchanged": 154,
       "conflict": 0
     },
     "sources": [
       {
         "source": "unsupervised-pointcloud-seg",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1,
@@ -34100,8 +34204,8 @@
       },
       {
         "source": "contrastive-learning",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0,
@@ -34111,19 +34215,21 @@
       {
         "source": "autonomous-driving",
         "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
-        "status": "failed",
-        "error": "SourceError: HTTP 429 from arXiv"
+        "status": "ok",
+        "matched": 3,
+        "stored": 3,
+        "skipped": 0
       },
       {
         "source": "3d-gaussian",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 11,
-        "stored": 11,
+        "matched": 12,
+        "stored": 12,
         "skipped": 0
       },
       {
@@ -34192,19 +34298,52 @@
       {
         "source": "openalex:tpami",
         "journal": "IEEE TPAMI",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 5,
+        "matched": 8,
         "stored": 0,
-        "skipped": 5
+        "skipped": 8
       },
       {
         "source": "openalex:ijcv",
         "journal": "IJCV",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
+        "backlog_days": 0,
+        "status": "ok",
+        "matched": 2,
+        "stored": 0,
+        "skipped": 2
+      },
+      {
+        "source": "openalex:tvcg",
+        "journal": "IEEE TVCG",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
+        "backlog_days": 0,
+        "status": "ok",
+        "matched": 9,
+        "stored": 0,
+        "skipped": 9
+      },
+      {
+        "source": "openalex:tip",
+        "journal": "IEEE TIP",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
+        "backlog_days": 0,
+        "status": "ok",
+        "matched": 12,
+        "stored": 0,
+        "skipped": 12
+      },
+      {
+        "source": "openalex:ral",
+        "journal": "IEEE RA-L",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 3,
@@ -34212,55 +34351,22 @@
         "skipped": 3
       },
       {
-        "source": "openalex:tvcg",
-        "journal": "IEEE TVCG",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
-        "backlog_days": 0,
-        "status": "ok",
-        "matched": 6,
-        "stored": 2,
-        "skipped": 4
-      },
-      {
-        "source": "openalex:tip",
-        "journal": "IEEE TIP",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
-        "backlog_days": 0,
-        "status": "ok",
-        "matched": 15,
-        "stored": 0,
-        "skipped": 15
-      },
-      {
-        "source": "openalex:ral",
-        "journal": "IEEE RA-L",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
-        "backlog_days": 0,
-        "status": "ok",
-        "matched": 5,
-        "stored": 0,
-        "skipped": 5
-      },
-      {
         "source": "openalex:isprs",
         "journal": "ISPRS J. P&RS",
-        "start": "2026-12-15T06:59:02Z",
-        "end": "2026-12-23T06:28:10Z",
+        "start": "2026-12-16T06:28:10Z",
+        "end": "2026-12-24T06:38:45Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 15,
+        "matched": 12,
         "stored": 0,
-        "skipped": 15
+        "skipped": 12
       },
       {
         "source": "known-revisions",
         "status": "ok",
         "matched": 40,
         "checked": 40,
-        "total_known": 204,
+        "total_known": 205,
         "stored": 40,
         "skipped": 0
       }
@@ -34278,7 +34384,7 @@
           "stored": 49
         },
         "2026": {
-          "last_success": "2026-12-23T06:28:10Z",
+          "last_success": "2026-12-24T06:38:45Z",
           "matched": 4055,
           "stored": 58
         }
@@ -34305,7 +34411,7 @@
           "stored": 0
         },
         "2026": {
-          "last_success": "2026-12-23T06:28:10Z",
+          "last_success": "2026-12-24T06:38:45Z",
           "matched": 2835,
           "stored": 36
         }
@@ -34321,7 +34427,7 @@
           "stored": 2
         },
         "2026": {
-          "last_success": "2026-12-23T06:28:10Z",
+          "last_success": "2026-12-24T06:38:45Z",
           "matched": 177,
           "stored": 6
         }
@@ -34342,33 +34448,33 @@
   "openalex": {
     "tpami": {
       "filter_hash": "8a4a53903c22830bb7bd2b7d9dfbf83c81cf7569f337dbc86aa152118b8619a0",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "ijcv": {
       "filter_hash": "e1699a41b1bbbb53aaa1b8d9d404eac090662ee6ec4551be146f7c53ca2b934a",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "tvcg": {
       "filter_hash": "bd31345905aa54af4af85ea7eadcec57ed688e69e73180c2a91d3af02eb8692d",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "tip": {
       "filter_hash": "4bde1e550c96d75c26508389a8fd42acdec98fa303d812a472adbf636cb57df7",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "ral": {
       "filter_hash": "27f8c15a362c4e70bf9ef0dbf189a68602c9782712775be815bfd6512aeb7a20",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     },
     "isprs": {
       "filter_hash": "62b6dc9b980c7b38d9505df72813e53d6122a339e46040c133f257723f416948",
-      "completed_until": "2026-12-23T06:28:10Z",
-      "last_success": "2026-12-23T06:28:10Z"
+      "completed_until": "2026-12-24T06:38:45Z",
+      "last_success": "2026-12-24T06:38:45Z"
     }
   }
 }
