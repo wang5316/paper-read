@@ -23817,7 +23817,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-24T10:21:17Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -23902,7 +23902,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-24T10:21:17Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24127,7 +24127,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-24T10:21:17Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24217,7 +24217,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-24T10:21:17Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24292,7 +24292,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-25T09:02:30Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24373,7 +24373,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-25T09:02:30Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24456,7 +24456,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-25T09:02:30Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24526,7 +24526,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-26T08:50:25Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24592,7 +24592,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-26T08:50:25Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24666,7 +24666,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24736,7 +24736,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24814,7 +24814,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -24856,7 +24856,7 @@
     },
     "arxiv:2611.36881": {
       "id": "arxiv:2611.36881",
-      "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+      "title": "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving",
       "authors": [
         "Cong Feng",
         "Jiakai Wang",
@@ -24866,10 +24866,10 @@
         "Hui He",
         "Xianglong Liu"
       ],
-      "abstract": "Closed-loop simulation for autonomous driving has garnered widespread attention in recent years, yet, to our knowledge, no occupancy simulator is at once real-time, high-fidelity, long-horizon, and able to exercise diverse, learnable traffic. This shortfall stems largely from the prevailing practice of building occupancy simulators on a learned world model, which entangles scene evolution with the decision making of traffic participants (i.e., actors). We therefore rethink whether an occupancy simulator must rely on a learned world model, and propose WorldOcc, an occupancy simulator that is fast, faithful, and sustained over long rollouts, without a learned world model. At its core is a policy-scene disentangled architecture that models the scene transition and the actor policy independently, so each serves its own end, the transition for fidelity and the policy for diversity and flexibility. For high fidelity over a long horizon, we design an error-bounded rigid-operator transition, Ego Warp-Recenter and Actor Erase-Print, that reconstructs each occupancy state from its same-time recorded reference rather than recursively forecasting voxel labels. For diverse traffic behaviors, we tailor a plug-and-play actor policy network that learns and deploys behaviors, from normal to adversarial, effectively inside the simulator. WorldOcc's ego transition runs at about 1270 FPS on an RTX 4090 GPU with pooled IoU 75.6% over 16 s (the log-replay ceiling is 100%). Beyond simulation, we introduce WorldOcc-Bench, to our knowledge the first closed-loop benchmark for occupancy planners with diverse traffic, benchmarking six recent planner families. WorldOcc not only reveals the vulnerability of occupancy planners under closed-loop conditions with diverse traffic, but also shows potential as an effective post-training environment.",
+      "abstract": "Interactive driving simulation faces a fundamental trade-off between geometric fidelity and computational efficiency: 2D vector simulators scale readily but discard 3D structure, elevation, and occlusion, whereas 3D graphics engines and neural renderers tie simulation speed to photorealistic image synthesis. While 3D semantic occupancy offers a compelling intermediate representation for perception and planning, recorded occupancy logs remain fixed to the original ego trajectory and cannot support counterfactual interaction. We introduce WorldOcc, a real-time 3D semantic occupancy simulator built on a policy-scene disentangled architecture. By decoupling static world geometry and non-planar terrain from dynamic actors, WorldOcc synthesizes counterfactual 3D occupancy observations under arbitrary ego and traffic motions through analytic rigid-body updates and view-consistent visibility modeling. We further prove that this explicit formulation admits a horizon-independent discretization error bound and exact fixed-viewpoint locality. Across six driving datasets, WorldOcc sustains stable geometric fidelity over extended rollouts, aligns closely with multi-modal scene representations, and runs orders of magnitude faster than 3D rendering simulators on commodity CPUs---making interactive 3D occupancy simulation lightweight enough to run directly in a web browser.",
       "published": "2026-11-27T04:27:21Z",
-      "updated": "2026-11-27T04:27:21Z",
-      "version": 1,
+      "updated": "2026-12-31T15:33:12Z",
+      "version": 2,
       "identifiers": {
         "arxiv": [
           "2611.36881"
@@ -24879,7 +24879,7 @@
       "url": "https://arxiv.org/abs/2611.36881",
       "pdf": "https://arxiv.org/pdf/2611.36881",
       "venue": "arXiv",
-      "comment": "",
+      "comment": "17 pages, 10 figures. Updated evaluation splits across six driving datasets (818 val clips / 31,583 frames, nuPlan-Occ val & Bench2Drive-V0.0.4). Project: https://2far2long-cmd.github.io/page/ | Simulator: https://2far2long-cmd.github.io/WorldOcc-Drive/ | Code: https://github.com/2far2long-cmd/WorldOcc | Dataset: https://huggingface.co/datasets/HF-Boy/WorldOcc",
       "categories": [
         "cs.AI"
       ],
@@ -24889,11 +24889,18 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
-      "versions": [],
+      "versions": [
+        {
+          "title": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors",
+          "version": 1,
+          "updated": "2026-11-27T04:27:21Z",
+          "published": "2026-11-27T04:27:21Z"
+        }
+      ],
       "abstract_source": "arxiv",
       "classification": {
         "bucket": "related",
@@ -24903,23 +24910,33 @@
         "task": "adjacent",
         "methods": [
           "alignment",
+          "cross-modal",
+          "geometry",
           "occupancy"
         ],
         "basis": "title+abstract",
-        "certainty": "needs-review",
+        "certainty": "clear-keywords",
         "note": "自动关键词初筛;标签可能来自背景或对比描述,不代表已核实任务设置、实验条件或论文贡献。",
         "evidence": [
           {
             "label": "alignment",
-            "quote": "policy network that learns and deploys behaviors, from normal to adversarial, effectively inside the simulator. WorldOcc's ego transition runs at about 1270 FPS on an RTX 4090"
+            "quote": "ldOcc sustains stable geometric fidelity over extended rollouts, aligns closely with multi-modal scene representations, and runs orders of magnitude faster than 3D render"
+          },
+          {
+            "label": "cross-modal",
+            "quote": "e geometric fidelity over extended rollouts, aligns closely with multi-modal scene representations, and runs orders of magnitude faster than 3D rendering simulators on commodit"
+          },
+          {
+            "label": "geometry",
+            "quote": "ractive driving simulation faces a fundamental trade-off between geometric fidelity and computational efficiency: 2D vector simulators scale readily but discard 3D structur"
           },
           {
             "label": "occupancy",
-            "quote": "WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors Closed-loop s"
+            "quote": "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving Interactive driving simulation faces a fundamental trade-off between geometr"
           },
           {
             "label": "AD",
-            "quote": "verse and Learnable Traffic Behaviors Closed-loop simulation for autonomous driving has garnered widespread attention in recent years, yet, to our knowledge, no occupancy simulator is"
+            "quote": "orldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving Interactive driving simulation faces a fundamental trade-off between geometric fidelity and computa"
           }
         ]
       }
@@ -24960,7 +24977,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25032,7 +25049,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25105,7 +25122,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25184,7 +25201,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25258,7 +25275,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25335,7 +25352,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25409,7 +25426,7 @@
         "arxiv"
       ],
       "first_seen": "2026-11-30T08:55:48Z",
-      "last_seen": "2026-12-27T06:25:58Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25635,7 +25652,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25726,7 +25743,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25822,7 +25839,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-01T16:34:54Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25917,7 +25934,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -25996,7 +26013,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26072,7 +26089,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26160,7 +26177,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26227,7 +26244,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-02T21:58:34Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26294,7 +26311,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26374,7 +26391,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26446,7 +26463,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-04T01:25:22Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26513,7 +26530,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26588,7 +26605,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26678,7 +26695,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26768,7 +26785,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -26855,7 +26872,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-05T08:20:36Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -27320,7 +27337,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-07T08:51:39Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -27406,7 +27423,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-07T08:51:39Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -27564,7 +27581,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-07T08:51:39Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -27633,7 +27650,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-07T08:51:39Z",
-      "last_seen": "2026-12-28T07:19:00Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31028,7 +31045,7 @@
         "openalex"
       ],
       "first_seen": "2026-12-28T07:19:00Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31104,7 +31121,7 @@
         "openalex"
       ],
       "first_seen": "2026-12-28T07:19:00Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31180,7 +31197,7 @@
         "openalex"
       ],
       "first_seen": "2026-12-28T07:19:00Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31253,7 +31270,7 @@
         "openalex"
       ],
       "first_seen": "2026-12-28T07:19:00Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31412,7 +31429,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-29T07:37:22Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31480,7 +31497,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-29T07:37:22Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31626,7 +31643,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31719,7 +31736,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31787,7 +31804,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31861,7 +31878,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -31953,7 +31970,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32031,7 +32048,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32099,7 +32116,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32186,7 +32203,7 @@
         "arxiv"
       ],
       "first_seen": "2026-12-31T07:12:05Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32258,7 +32275,7 @@
         "arxiv"
       ],
       "first_seen": "2027-01-01T07:32:39Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32344,7 +32361,7 @@
         "arxiv"
       ],
       "first_seen": "2027-01-01T07:32:39Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32404,7 +32421,7 @@
       "abstract_source": "openalex",
       "published": "2026-12-29T00:00:00Z",
       "published_precision": "day",
-      "updated": "2026-12-31T06:48:58.149507",
+      "updated": "2027-01-01T07:08:09.838822",
       "version": 0,
       "identifiers": {
         "arxiv": [],
@@ -32426,7 +32443,7 @@
         "openalex"
       ],
       "first_seen": "2027-01-01T07:32:39Z",
-      "last_seen": "2027-01-01T07:32:39Z",
+      "last_seen": "2027-01-02T06:59:47Z",
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
@@ -32459,23 +32476,23 @@
   "queries": {
     "unsupervised-pointcloud-seg": {
       "query_hash": "92213064035cd303bdb9e8d8fde63f27666cbf56c8152ed8222cdf64fcd52c3c",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "contrastive-learning": {
       "query_hash": "df500156a463c480a2eb038a93e2493360cee533b2bac464b5b1ca9d2ecd1f61",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "autonomous-driving": {
       "query_hash": "7bf636a218a76f81768419d51e4b4bcd57e46f461033c76fa44fc8733a876962",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "3d-gaussian": {
       "query_hash": "2e99cb734e63685e5bbe44e68201bcdc123d8df343aa3573238b0e75430217cc",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     }
   },
   "events": [
@@ -36020,9 +36037,17 @@
       "paper_id": "doi:10.1109/tpami.2026.3767637",
       "title": "Can BEV Perception Gracefully Degrade Under Sensor Failures?",
       "at": "2027-01-01T07:32:39Z"
+    },
+    {
+      "key": "4ee0e29e96667310a7436b22",
+      "kind": "revised",
+      "paper_id": "arxiv:2611.36881",
+      "title": "WorldOcc: Real-Time Counterfactual Simulation in 3D Occupancy for Autonomous Driving",
+      "at": "2027-01-02T06:59:47Z",
+      "previous_version": 1
     }
   ],
-  "revision_cursor": 126,
+  "revision_cursor": 166,
   "runs": [
     {
       "at": "2026-10-19T08:08:31Z",
@@ -36078,23 +36103,23 @@
       "note": "新增指本站首次发现;修订另计;关键词初筛不等于全文审核。"
     }
   ],
-  "last_full_success": "2027-01-01T07:32:39Z",
+  "last_full_success": "2027-01-02T06:59:47Z",
   "last_run": {
-    "at": "2027-01-01T07:32:39Z",
+    "at": "2027-01-02T06:59:47Z",
     "status": "ok",
     "counts": {
-      "new": 3,
-      "revised": 0,
+      "new": 0,
+      "revised": 1,
       "existing": 0,
-      "metadata": 1,
-      "unchanged": 57,
+      "metadata": 0,
+      "unchanged": 56,
       "conflict": 0
     },
     "sources": [
       {
         "source": "unsupervised-pointcloud-seg",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0,
@@ -36103,8 +36128,8 @@
       },
       {
         "source": "contrastive-learning",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1,
@@ -36113,22 +36138,22 @@
       },
       {
         "source": "autonomous-driving",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 5,
-        "stored": 5,
+        "matched": 4,
+        "stored": 4,
         "skipped": 0
       },
       {
         "source": "3d-gaussian",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 9,
-        "stored": 9,
+        "matched": 7,
+        "stored": 7,
         "skipped": 0
       },
       {
@@ -36182,19 +36207,19 @@
       {
         "source": "openalex:tpami",
         "journal": "IEEE TPAMI",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 7,
-        "stored": 2,
-        "skipped": 5
+        "matched": 4,
+        "stored": 1,
+        "skipped": 3
       },
       {
         "source": "openalex:ijcv",
         "journal": "IJCV",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0,
@@ -36204,30 +36229,30 @@
       {
         "source": "openalex:tvcg",
         "journal": "IEEE TVCG",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 45,
+        "matched": 43,
         "stored": 2,
-        "skipped": 43
+        "skipped": 41
       },
       {
         "source": "openalex:tip",
         "journal": "IEEE TIP",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 5,
+        "matched": 8,
         "stored": 2,
-        "skipped": 3
+        "skipped": 6
       },
       {
         "source": "openalex:ral",
         "journal": "IEEE RA-L",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0,
@@ -36237,8 +36262,8 @@
       {
         "source": "openalex:isprs",
         "journal": "ISPRS J. P&RS",
-        "start": "2026-12-24T07:12:05Z",
-        "end": "2027-01-01T07:32:39Z",
+        "start": "2026-12-25T07:32:39Z",
+        "end": "2027-01-02T06:59:47Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 12,
@@ -36332,33 +36357,33 @@
   "openalex": {
     "tpami": {
       "filter_hash": "8a4a53903c22830bb7bd2b7d9dfbf83c81cf7569f337dbc86aa152118b8619a0",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "ijcv": {
       "filter_hash": "e1699a41b1bbbb53aaa1b8d9d404eac090662ee6ec4551be146f7c53ca2b934a",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "tvcg": {
       "filter_hash": "bd31345905aa54af4af85ea7eadcec57ed688e69e73180c2a91d3af02eb8692d",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "tip": {
       "filter_hash": "4bde1e550c96d75c26508389a8fd42acdec98fa303d812a472adbf636cb57df7",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "ral": {
       "filter_hash": "27f8c15a362c4e70bf9ef0dbf189a68602c9782712775be815bfd6512aeb7a20",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     },
     "isprs": {
       "filter_hash": "62b6dc9b980c7b38d9505df72813e53d6122a339e46040c133f257723f416948",
-      "completed_until": "2027-01-01T07:32:39Z",
-      "last_success": "2027-01-01T07:32:39Z"
+      "completed_until": "2027-01-02T06:59:47Z",
+      "last_success": "2027-01-02T06:59:47Z"
     }
   }
 }
